@@ -601,3 +601,16 @@ If you find our paper and code useful in your research, please consider giving a
 For questions and feedback, please contact us at: shyuan-cs@hotmail.com
 
 
+
+
+---
+
+Crafted with ❤️ by the youxiachaim/Helios team.
+
+If this project helps you, please give it a ⭐ — it means a lot!
+
+[![Follow](https://img.shields.io/badge/follow-youxiachaim-blue?style=social&logo=github)](https://github.com/youxiachaim)
+[![Twitter](https://img.shields.io/twitter/follow/youxiachaim?style=social)](https://twitter.com/youxiachaim)
+
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Back to top](https://img.shields.io/badge/Back-to%20top-9ca3af)](#repo)
