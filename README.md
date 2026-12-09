@@ -614,3 +614,24 @@ If this project helps you, please give it a ⭐ — it means a lot!
 
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Back to top](https://img.shields.io/badge/Back-to%20top-9ca3af)](#repo)
+
+
+## Docker
+
+### Build the image
+```bash
+docker build -t youxiachaim/Helios:latest .
+```
+
+### Run locally
+```bash
+docker run -p 8080:8080 \
+  -e DATABASE_URL=jdbc:sqlite:/data/Helios.db \
+  -v $(pwd)/data:/data \
+  youxiachaim/Helios:latest
+```
+
+### Docker Compose (includes Postgres)
+```bash
+docker-compose up -d
+```
